@@ -61,5 +61,5 @@ Target roles: Embedded Software Engineer | Embedded Hardware Engineer | Embedded
 ---
 
 ## About
-Computer Engineering student targeting embedded software engineering roles
-in automotive, aerospace, and IoT industries.
+Computer Engineering student targeting embedded engineering roles
+in semiconductor, computing hardware, automotive, and aerospace industries.
