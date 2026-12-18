@@ -43,7 +43,7 @@ Target roles: Embedded Software Engineer | Embedded Hardware Engineer | Embedded
 | Project | Description | Status |
 |---------|-------------|--------|
 | RTOS Kernel Simulator w/ Interrupts | Preemptive scheduler with simulated interrupt handling | ⏳ Pending |
-| Sensor Data Pipeline | Multi-sensor data processing | ⏳ Pending |
+| Real-Time Sensor Data Pipeline | Producer-consumer ingestion pipeline over simulated UART/CAN | ⏳ Pending |
 
 ---
 
