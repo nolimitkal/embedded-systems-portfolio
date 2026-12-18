@@ -42,8 +42,7 @@ Target roles: Embedded Software Engineer | Embedded Hardware Engineer | Embedded
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| Interrupt Handler Simulator | Simulated interrupt handling | ⏳ Pending |
-| RTOS Kernel Simulator | Basic task scheduler simulation | ⏳ Pending |
+| RTOS Kernel Simulator w/ Interrupts | Preemptive scheduler with simulated interrupt handling | ⏳ Pending |
 | Sensor Data Pipeline | Multi-sensor data processing | ⏳ Pending |
 
 ---
